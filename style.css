@@ -1,3 +1,73 @@
 body {
     font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    background-color: black;
+    color: white;
+    /* overflow creates a scrolling bar we only need it in the main 
+    section so for whole body we deactivate it */
+    overflow: hidden;
+    
+}
+
+.main{
+    display: flex;
+}
+
+.sidebar{
+    background-color: black;
+    width: 340px;
+    border-radius: 1rem; /*16px*/
+    overflow: auto;
+}
+
+.maincontent{
+    background-color: #121212;
+    height: 100vh;
+    flex: 1;
+    border-radius: 1rem; /*16px*/
+}
+
+.musicplayer{
+    background-color: black;
+    position: fixed;
+    bottom: 0;
+    height: 72px;
+    width: 100%;
+}
+
+.homebar{
+    color: white;
+    background-color: #121212;
+    border-radius: 1rem;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0.5rem 0.75rem;
+}
+
+
+.navbutton{
+    line-height: 2.5rem;
+    opacity: 0.7;
+    padding: 0.5 0.75;
+    
+}
+
+.navbutton:hover{
+    opacity: 1;
+}
+.navbutton a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.25rem;
+    padding-left: 0.5rem;
+}
+
+.navbutton i{
+    font: 1.25rem;
+}
+
+.navbutton:hover{
+    opacity: 1;
 }
