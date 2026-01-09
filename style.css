@@ -136,5 +136,47 @@ body {
     width: fit-content;
 }
 
+.sticky-navbar{
+    position: sticky;
+    background-color: #121212;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
+.sticky-navbar-buttons{
+    padding: 0.2rem;
+    margin: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sticky-navbar-icons{
+    padding: 0.2;
+    margin-left: 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.sticky-navbar-buttons .nav-items{
+    margin-right: 1rem;
+}
+
+.sticky-navbar-icons img{
+    margin-left: 1rem;
+}
+
+.sticky-navbar-buttons .dark-badge{
+    color: white;
+    background-color: black;
+}
+
+
+@media (max-width: 1000px){
+    .sticky-navbar .hide{
+        display: none;
+    }
+}
 
