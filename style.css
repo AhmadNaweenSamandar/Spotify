@@ -233,3 +233,45 @@ body {
     border-top: 2px solid white;
     opacity: 0.5;
 }
+
+.musicplayer{
+    display: flex;
+
+}
+
+.music-album{
+    width: 25%;
+
+}
+
+.music-player{
+    width: 50%;
+}
+
+.music-control{
+    width: 25%;
+}
+
+.player-icons{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-left: 0.5rem;
+}
+
+.player-icons img{
+    height: 1rem;
+    width: 1rem;
+}
+
+.playerbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.sliding-music-bar{
+    width: 70%;
+}
