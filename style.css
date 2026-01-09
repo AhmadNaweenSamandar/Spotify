@@ -1,3 +1,235 @@
 body {
     font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    background-color: black;
+    color: white;
+    /* overflow creates a scrolling bar we only need it in the main 
+    section so for whole body we deactivate it */
+    overflow: hidden;
+    
+}
+
+.main{
+    display: flex;
+}
+
+.sidebar{
+    background-color: black;
+    width: 340px;
+    border-radius: 1rem; /*16px*/
+    overflow: auto;
+}
+
+.maincontent{
+    background-color: #121212;
+    height: 100vh;
+    flex: 1;
+    border-radius: 1rem; /*16px*/
+}
+
+.musicplayer{
+    background-color: black;
+    position: fixed;
+    bottom: 0;
+    height: 72px;
+    width: 100%;
+}
+
+.homebar{
+    color: white;
+    background-color: #121212;
+    border-radius: 1rem;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0.5rem 0.75rem;
+    margin: 0.5rem;
+}
+
+
+.navbutton{
+    line-height: 2.5rem;
+    opacity: 0.7;
+    padding: 0.5 0.75;
+    
+}
+
+.navbutton:hover{
+    opacity: 1;
+}
+.navbutton a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.25rem;
+    padding-left: 0.5rem;
+}
+
+.navbutton i{
+    font: 1.25rem;
+}
+
+.navbutton:hover{
+    opacity: 1;
+}
+.librarybar{
+    background-color: #121212;
+    height: 100vh;
+    overflow: hidden;
+    border-radius: 1rem;
+    margin: 0.5rem;
+    padding: 0.5rem;
+}
+.libraryhead{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0.5rem 0.75rem;
+
+}
+
+.librarytitle img{
+    height: 1.25rem;
+    width: 1.25rem;
+}
+
+.libraryhead a{
+    text-decoration: none;
+    color: white;
+    
+}
+
+.libraryicon{
+    font-size: 1.25rem;
+    
+}
+
+.libraryicon i{
+    opacity: 0.7;
+    margin-right: 0.5rem; 
+}
+
+.libraryicon i:hover{
+    opacity: 1;
+}
+
+.librarybox .box{
+    background-color: #232323;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin: 0.5rem 0 0.75rem 0;
+}
+
+.librarybox .box .paraone{
+    font-weight: 700;
+}
+
+.librarybox .box .paratwo{
+    font-size: 0.85rem;
+}
+
+.librarybox button{
+    background-color: #fff;
+    border: none;
+    border-radius: 100px;
+    padding: 0.5rem 1rem;
+    font-weight: 700;
+    margin-top: 0.5rem;
+    height: 2rem;
+    width: fit-content;
+}
+
+.maincontent{
+    padding-left: 2rem;
+    margin: 0.5rem;
+    margin-left: 0;
+}
+
+.sticky-navbar{
+    position: sticky;
+    background-color: #121212;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sticky-navbar-buttons{
+    padding: 0.2rem;
+    margin: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sticky-navbar-icons{
+    padding: 0.2;
+    margin-left: 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.sticky-navbar-buttons .nav-items{
+    margin-right: 1rem;
+}
+
+.sticky-navbar-icons img{
+    margin-left: 1rem;
+}
+
+.sticky-navbar-buttons .dark-badge{
+    color: white;
+    background-color: black;
+}
+
+
+@media (max-width: 1000px){
+    .sticky-navbar .hide{
+        display: none;
+    }
+}
+
+.maincontent{
+    overflow: auto;
+}
+.card{
+    width: 200px;
+    background-color: #232323;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    margin-right: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+.card .firstpara{
+    font-weight: 700;
+}
+
+.card .secondpara{
+    opacity: 0.5;
+}
+
+.card-section{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card-end-section{
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.card-end-section .end-section-line{
+    width: 80%;
+    height: 50%;
+    border-top: 2px solid white;
+    opacity: 0.5;
 }
