@@ -44,6 +44,7 @@ body {
     flex-direction: column;
     justify-content: center;
     padding: 0.5rem 0.75rem;
+    margin: 0.5rem;
 }
 
 
@@ -76,13 +77,14 @@ body {
     height: 100vh;
     overflow: hidden;
     border-radius: 1rem;
+    margin: 0.5rem;
+    padding: 0.5rem;
 }
 .libraryhead{
     display:flex;
     flex-direction: row;
     justify-content: space-between;
     padding: 0.5rem 0.75rem;
-    margin-top: 0.5rem;
 
 }
 
@@ -94,6 +96,7 @@ body {
 .libraryhead a{
     text-decoration: none;
     color: white;
+    
 }
 
 .libraryicon{
@@ -134,6 +137,12 @@ body {
     margin-top: 0.5rem;
     height: 2rem;
     width: fit-content;
+}
+
+.maincontent{
+    padding-left: 2rem;
+    margin: 0.5rem;
+    margin-left: 0;
 }
 
 .sticky-navbar{
@@ -180,3 +189,47 @@ body {
     }
 }
 
+.maincontent{
+    overflow: auto;
+}
+.card{
+    width: 200px;
+    background-color: #232323;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    margin-right: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+.card .firstpara{
+    font-weight: 700;
+}
+
+.card .secondpara{
+    opacity: 0.5;
+}
+
+.card-section{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card-end-section{
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.card-end-section .end-section-line{
+    width: 80%;
+    height: 50%;
+    border-top: 2px solid white;
+    opacity: 0.5;
+}
