@@ -233,3 +233,143 @@ body {
     border-top: 2px solid white;
     opacity: 0.5;
 }
+
+.musicplayer{
+    display: flex;
+
+}
+
+.music-album{
+    width: 25%;
+
+}
+
+.music-player{
+    width: 50%;
+}
+
+.music-control{
+    width: 25%;
+}
+
+.player-icons{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    align-items: center;
+    /* padding-left: 0.5rem;
+    padding-top: 0.5rem; */
+    padding: 0.5rem 0 0.5rem 0.5rem;
+}
+
+.player-icons img{
+    height: 1rem;
+    width: 1rem;
+}
+
+.playerbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.sliding-music-bar{
+    width: 70%;
+}
+
+.music-album {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+
+.music-album .albumimage{
+    display: flex;
+    align-items: center;
+
+}
+
+.music-album p{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.albumimage img{
+    height: 23%;
+    width: 23%;
+    margin-left: 1rem;
+    padding: 0.25rem;
+    border-radius: 0.75rem;
+}
+
+.albumname{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 1rem;
+    line-height: none;
+    
+
+}
+
+/* .albumname p{
+    font-weight: 200;
+} */
+
+.albumname p .album-title{
+    font-weight: bold;
+    font-weight: 200;
+}
+
+.albumname .album-singer{
+    font-weight: 200;
+    opacity: 0.7;
+    
+}
+
+.albumname p:hover{
+    opacity: 1;
+
+
+}
+.albumicons{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.albumicons i{
+    font-size: 1.25rem;
+    margin-left: 0.5rem;
+    opacity: 0.7;
+    
+}
+
+.albumicons i:hover{
+    opacity: 1;
+}
+
+.music-control{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.music-control i{
+    font-size: 1.25rem;
+    opacity: 0.7;
+}
+
+.music-control i:hover{
+    opacity: 1;
+
+}
+
+.volume-sidebar{
+    width: 40%;
+    height: 5%;
+}
