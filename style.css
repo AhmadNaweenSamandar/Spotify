@@ -313,10 +313,26 @@ body {
 
 }
 
-.albumname p{
+/* .albumname p{
+    font-weight: 200;
+} */
+
+.albumname p .album-title{
+    font-weight: bold;
     font-weight: 200;
 }
 
+.albumname .album-singer{
+    font-weight: 200;
+    opacity: 0.7;
+    
+}
+
+.albumname p:hover{
+    opacity: 1;
+
+
+}
 .albumicons{
     display: flex;
     align-items: center;
@@ -327,5 +343,33 @@ body {
 .albumicons i{
     font-size: 1.25rem;
     margin-left: 0.5rem;
+    opacity: 0.7;
     
+}
+
+.albumicons i:hover{
+    opacity: 1;
+}
+
+.music-control{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.music-control i{
+    font-size: 1.25rem;
+    opacity: 0.7;
+}
+
+.music-control i:hover{
+    opacity: 1;
+
+}
+
+.volume-sidebar{
+    width: 40%;
+    height: 5%;
 }
