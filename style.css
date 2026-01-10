@@ -277,3 +277,55 @@ body {
 .sliding-music-bar{
     width: 70%;
 }
+
+.music-album {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+
+.music-album .albumimage{
+    display: flex;
+    align-items: center;
+
+}
+
+.music-album p{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.albumimage img{
+    height: 23%;
+    width: 23%;
+    margin-left: 1rem;
+    padding: 0.25rem;
+    border-radius: 0.75rem;
+}
+
+.albumname{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 1rem;
+    line-height: none;
+    
+
+}
+
+.albumname p{
+    font-weight: 200;
+}
+
+.albumicons{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.albumicons i{
+    font-size: 1.25rem;
+    margin-left: 0.5rem;
+    
+}
